@@ -52,17 +52,24 @@ DC, Marvel, Phighting, Project moon(lbt corp, LoR), Hsr
 
 ⋆⑅˚₊ʚ𖦹ɞ ──────── ʚ𖦹ɞ⋆⑅˚₊
 
-Fish <𝟑 her [future wife](https://github.com/kittyrascal).ᐟ
+<br><br><br><br><br><br>
+<img align="left" img width="250" height="500" alt="kys." src="5.png" />
+<img align="right" img width="250" height="500" alt="kys." src="6.png" />
 
-<br><br><br><br><br>
-<div align="center">
-୨୧⋆⋅ ⏔⏔⏔⏔⏔⏔⏔⏔⏔ ♡ ⏔⏔⏔⏔⏔⏔⏔⏔⏔ ⋅⋆୨୧
+<br><br><br><br>
+ </div> <div align="center">
+୨୧⋆⋅ ⏔⏔⏔⏔⏔⏔⏔ ♡ ⏔⏔⏔⏔⏔⏔⏔ ⋅⋆୨୧
 <div>
 <br>
-   
+ 
+Fish <𝟑 her [future wife](https://github.com/kittyrascal).ᐟ
+
+
 [@pt-fashion](https://github.com/pt-fashion)'s Alex Albon and Galex's biggest fan!
    
 [𝐚𝐭𝐚](https://fishjam.atabook.org/) ・ [𝐬𝐭𝐫𝐚𝐰](https://fishjam.straw.page/)  ・  [𝐠𝐮𝐧𝐬](https://guns.lol/fishjam)
+
+
 
 
 
