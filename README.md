@@ -83,6 +83,8 @@ Fish <𝟑 her [future wife](https://github.com/kittyrascal).ᐟ
 <br><br><br><br><br><br>
 <div></div>
 
+<h6>all art by @@vondutch_life on twt</h6>
+
 <img align="center" img width="1000" height="80" alt="kys." src="tumblr_47037269c21fc333bfb9ee1c7419d37c_37564862_2048.png" />
 
 
