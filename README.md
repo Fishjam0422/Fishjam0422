@@ -72,8 +72,10 @@ Fish <𝟑 her [future wife](https://github.com/kittyrascal).ᐟ
 [𝐚𝐭𝐚](https://fishjam.atabook.org/) ・ [𝐬𝐭𝐫𝐚𝐰](https://fishjam.straw.page/)  ・  [𝐠𝐮𝐧𝐬](https://guns.lol/fishjam)
 
 
+<br><br><br><br><br><br>
+<div></div>
 
-
+<img align="center" img width="1000" height="80" alt="kys." src="tumblr_47037269c21fc333bfb9ee1c7419d37c_37564862_2048.png" />
 
 
 
