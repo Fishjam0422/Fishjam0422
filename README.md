@@ -35,9 +35,13 @@ Dark shippers
 <div align="center"> <details>
     <summary> BYI </summary>
 𖤓 My mood determines how I interact so IWEC Unless close at all times
+  <div></div>
 𖤓 Pref if you use tone tags
+  <div></div>
 𖤓 If seen w my GF, Int freely but no C+H unless stated otherwise
+  <div></div>
 𖤓 If you dislike my GF, DNI or IWEC
+  <div></div>
  </details>
  
 ⋆⑅˚₊ʚ𖦹ɞ ─────────── ʚ𖦹ɞ⋆⑅˚₊
