@@ -65,7 +65,7 @@ DC, Marvel, Phighting, Project moon(lbt corp, LoR), Hsr
 <br>
  
 Fish <𝟑 her [future wife](https://github.com/kittyrascal).ᐟ
-
+<div>
 
 [@pt-fashion](https://github.com/pt-fashion)'s Alex Albon and Galex's biggest fan!
    
