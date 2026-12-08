@@ -2,7 +2,7 @@
 <img src="https://komarev.com/ghpvc/?username=Fishjam0422&color=0859bd&label=Future_WDCs">
  <div> 
     <br>
-<img align="left" img width="400" height="400" alt="kys." src="1.png" />
+<img align="left" img width="350" height="350" alt="kys." src="1.png" />
 
 <div align="center"> 
   <br> 
