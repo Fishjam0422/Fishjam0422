@@ -2,7 +2,7 @@
 <img src="https://komarev.com/ghpvc/?username=Fishjam0422&color=0859bd&label=Future_WDCs">
  <div> 
     <br>
-<img align="left" img width="400" height="600" alt="kys." src="Copy of Untitled (24.79 x 27.79 in) (24.79 x 32.79 in).png" />
+<img align="left" img width="350" height="550" alt="kys." src="Copy of Untitled (24.79 x 27.79 in) (24.79 x 32.79 in).png" />
 
 <div align="center"> 
   <br> 
