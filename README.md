@@ -51,8 +51,8 @@ DC, Marvel, Phighting, Project moon(lbt corp, LoR), Hsr
 </details>
 
 ⋆⑅˚₊ʚ𖦹ɞ ──────── ʚ𖦹ɞ⋆⑅˚₊
+<img align="center" img width="2000" height="100" alt="kys." src="tumblr_cbd68caf45ed75737732618de89538e5_6a31d479_1280.png" />
 
-<br><br><br><br><br><br><br><br>
 <div></div>
 
 <img align="left" img width="220" height="500" alt="kys." src="5.png" />
