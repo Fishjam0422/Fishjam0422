@@ -16,7 +16,7 @@
   <div>
 
   </div>
-  
+  <h4> <h4>
 <div align="center"> <details>
     <summary> DNI </summary>
 Basic DNI
