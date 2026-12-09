@@ -55,7 +55,7 @@ F1, Oasis, Beatles
 <div></div>
 Inactive
 <div></div>
-DC, Marvel, Phighting, Project moon(lbt corp, LoR), Hsr
+DC, Marvel, Phighting, Project moon(lbt corp, LoR), Hsr etc...
 </details>
 
 ⋆⑅˚₊ʚ𖦹ɞ ──────── ʚ𖦹ɞ⋆⑅˚₊
