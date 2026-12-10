@@ -1,4 +1,4 @@
-<img align="center" img width="1000" height="80" alt="kys." src="tumblr_543a4509cdc5a15ff5d9fb00d7485a11_32440d8c_2048.png" />
+<img align="center" img width="1000" height="65" alt="kys." src="tumblr_543a4509cdc5a15ff5d9fb00d7485a11_32440d8c_2048.png" />
 
 
 
