@@ -19,14 +19,7 @@
   <h4> <h4>
 <div align="center"> <details>
     <summary> DNI </summary>
-Basic DNI
- <div></div>
--13, 20+
- <div></div>
-AI "art" supporters
- <div></div>
-Dark shippers
- <div></div>
+Basic DNI, -13, 20+, AI "art" supporters
 </details>
  
 ⋆⑅˚₊ʚ𖦹ɞ ────────────── ʚ𖦹ɞ⋆⑅˚₊
