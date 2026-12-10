@@ -9,7 +9,7 @@
 <img align="left" img width="350" height="550" alt="kys." src="Copy of Untitled (24.79 x 27.79 in) (24.79 x 32.79 in).png" />
 
 <div align="center"> 
-  <br> 
+ 
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Stylish&size=25&duration=4000&pause=600&color=3668F7&center=true&width=435&lines=Close+your+eyes;And+I'll+kiss+you;Tomorrow+I'll+miss+you;Remember+I'll+always+be+true)](https://git.io/typing-svg)
  
