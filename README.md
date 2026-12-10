@@ -10,13 +10,14 @@
 
 <div align="center"> 
  
- 
+ <br>
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Stylish&size=25&duration=4000&pause=600&color=3668F7&center=true&width=435&lines=Close+your+eyes;And+I'll+kiss+you;Tomorrow+I'll+miss+you;Remember+I'll+always+be+true)](https://git.io/typing-svg)
  
   <div>
 
   </div>
-  <h4> <h4>
+  <h5> <h5>
 <div align="center"> <details>
     <summary> DNI </summary>
 Basic DNI, -13, 20+, AI "art" supporters
